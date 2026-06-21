@@ -1,0 +1,35 @@
+================================================================================
+CONSTITUENCY PROFILE: Jowai
+================================================================================
+
+SNAPSHOT
+--------------------------------------------------------------------------------
+Constituency ID: MH029
+Region: Jaintia Hills
+District: West Jaintia Hills
+Electorate: 54,304
+Primary Occupation: Trade & Services
+Literacy Rate: 86.1% (↑ Above State Avg | ↑ Above Region Avg)
+
+SCHEME STATUS
+--------------------------------------------------------------------------------
+MGNREGS_Person_Days_FY2425: 8622 (↓ Below State Avg | ↓ Below Region Avg)
+PM_Awas_Completion_Pct: 64.1 (↓ Below State Avg | ↓ Below Region Avg)
+JJM_Functional_Tap_Connections_Pct: 80.3 (↑ Above State Avg | ↑ Above Region Avg)
+PM_KISAN_Beneficiaries: 621 (↓ Below State Avg | ↓ Below Region Avg)
+
+INFRASTRUCTURE
+--------------------------------------------------------------------------------
+Road_Length_Km: 49.4 (↓ Below State Avg | ↓ Below Region Avg)
+Pucca_Road_Pct: 81.9 (↑ Above State Avg | ↑ Above Region Avg)
+Internet_4G_Coverage_Pct: 70.9 (↑ Above State Avg | ↑ Above Region Avg)
+Health_Sub_Centres: 8 (↓ Below State Avg | ↓ Below Region Avg)
+Primary_Health_Centres: 4 (↑ Above State Avg | ↓ Below Region Avg)
+Community_Health_Centres: 1 (↓ Below State Avg | ↓ Below Region Avg)
+Govt_Primary_Schools: 9 (↓ Below State Avg | ↓ Below Region Avg)
+Govt_Secondary_Schools: 5 (↓ Below State Avg | ↓ Below Region Avg)
+
+FUND UTILISATION
+--------------------------------------------------------------------------------
+Utilisation: 47.8%
+⚠ WARNING: Fund Utilisation Below 60%
